@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Aman Kumar Singh 👋
 
-<!--
-**amankumar0315/amankumar0315** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Data Analyst | Business Analyst | Bengaluru, India
 
-Here are some ideas to get you started:
+I turn raw data into clear insights that help businesses make decisions.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Skills
+- **Databases:** SQL
+- **Programming:** Python (Pandas, NumPy, Matplotlib)
+- **Visualization:** Power BI, Excel
+- **Statistics:** SPSS
+
+## 📫 Connect with me
+- LinkedIn: [Aman Kumar Singh](https://www.linkedin.com/in/aman-kumar-analyst)
+- Email: [amankumarsingh0315@gmail.com](mailto:amankumarsingh0315@gmail.com)
+
+## 🌱 Currently
+- Building my portfolio with SQL, Python and Power BI projects
